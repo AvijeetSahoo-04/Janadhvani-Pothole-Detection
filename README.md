@@ -41,14 +41,6 @@
 | `GET`  | `/report` | Renders the route complaint submission form (`report_form.html`) |
 | `POST` | `/generate-report` | Generates and downloads the formatted `road_health_complaint_report.pdf` |
 
-## My Contributions
-
-* Engineered the **Flask web backend (`app.py`)** handling multipart image uploads, Roboflow REST API integration, severity/depth scoring logic, and REST endpoints.
-* Built the **automated PDF report generator (`report.py`)** using ReportLab to format route metadata, color-coded road health summaries, and paginated incident tables into official complaint documents.
-* Designed the **SQLite persistence schema (`potholes.db`)** with automatic database initialization and JSON map data APIs.
-* Developed the **responsive frontend UI (`templates/`, `static/css/style.css`, `static/js/map.js`)** integrating browser geolocation, camera capture, and interactive Leaflet.js incident mapping.
-
-
 ## Repository Structure
 
 Janadhvani-Pothole-Detection/
