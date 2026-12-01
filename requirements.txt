@@ -1,0 +1,6 @@
+flask
+requests
+gunicorn
+sqlalchemy
+python-dotenv
+reportlab

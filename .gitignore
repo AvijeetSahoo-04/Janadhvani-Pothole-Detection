@@ -1,0 +1,23 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & Environment
+.env
+
+# Local Database & Runtime Outputs
+*.db
+*.sqlite
+*.sqlite3
+uploads/*
+!uploads/.gitkeep
+/road_health_complaint_report.pdf
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
